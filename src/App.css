@@ -1,0 +1,8 @@
+
+
+.homePageLoginBackgroundImage {
+  background-image: url("./assets/images/LoginPage/loginBg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
