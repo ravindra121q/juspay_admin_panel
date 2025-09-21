@@ -24,7 +24,6 @@ This project is a **pixel-perfect implementation** of a SaaS Dashboard based on 
 
 - Scalable and modular React architecture.
 - **Meaningful micro-interactions** and smooth animations for better UX.
-- Responsive design across all screen sizes.
 - Cross-browser compatibility (Chrome, Firefox, Safari, Edge).
 
 The dashboard includes reusable components, charts, tables, modals, and a theme toggle system (light/dark mode).
@@ -106,7 +105,7 @@ src/
 ### Steps
 \`\`\`bash
 # Clone the repository
-git clone https://github.com/your-username/saas-dashboard.git
+git clone https://github.com/ravindra121q/juspay_admin_panel
 
 # Navigate to project folder
 cd saas-dashboard
@@ -128,8 +127,8 @@ npm run preview
 
 ## 🌍 Deployment
 
-Deployed using **Vercel / Netlify / GitHub Pages**.
-👉 [Live Demo Link](https://your-deployed-link.com)
+Deployed using **Vercel**
+👉 [Live Demo Link](https://juspay-admin-panel-ten.vercel.app/)
 
 ---
 
@@ -152,23 +151,10 @@ Deployed using **Vercel / Netlify / GitHub Pages**.
 
 ---
 
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome!
-Feel free to open an [issue](https://github.com/your-username/saas-dashboard/issues) or submit a PR.
-
----
-
-## 📃 License
-
-This project is licensed under the **MIT License**.
-See the [LICENSE](./LICENSE) file for details.
-
----
 
 ## 📬 Contact
 
 👨‍💻 Developed by **Ravindra**
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/your-link)
-- Email: [your-email@example.com](mailto:your-email@example.com)
+- GitHub: [@ravindra121q](https://github.com/ravindra121q)
+- LinkedIn: [Ravindra](https://www.linkedin.com/in/ravindra-react-developer/)
+- Email: [ravindra.dev07@gmail.com](mailto:ravindra.dev07@gmail.com)
