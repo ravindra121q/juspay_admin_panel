@@ -6,18 +6,53 @@ import { AuthContext } from "../../context/AuthContext";
 import images from "../../lib/exportImages";
 
 const barOptions = {
-  chart: { type: "bar", toolbar: { show: false }, stacked: false },
-  plotOptions: { bar: { columnWidth: "40%", borderRadius: 4 } },
-  dataLabels: { enabled: false },
+  chart: {
+    type: "bar",
+    stacked: true,
+    toolbar: { show: false },
+    height: 350,
+  },
+  plotOptions: {
+    bar: {
+      borderRadius: 2,
+      borderRadiusApplication: "end",
+      borderRadiusWhenStacked: "last",
+      columnWidth: "40%",
+    },
+  },
+  dataLabels: {
+    enabled: false,
+  },
   xaxis: {
     categories: ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
     labels: { style: { colors: "#9CA3AF" } },
+    axisBorder: { show: false },
+    axisTicks: { show: false },
   },
-  yaxis: { labels: { style: { colors: "#9CA3AF" } } },
-  grid: { borderColor: "#EDF2F7", strokeDashArray: 4 },
-  tooltip: { theme: "light" },
-  colors: ["#60A5FA", "#DBEAFE"],
+  yaxis: {
+    labels: {
+      style: { colors: "#9CA3AF" },
+      formatter: (val) => `${val}M`,
+    },
+  },
+  grid: {
+    borderColor: "#374151",
+    strokeDashArray: 0,
+    yaxis: { lines: { show: true } },
+  },
+  tooltip: {
+    theme: "dark",
+    y: {
+      formatter: (val) => `${val}M`,
+    },
+  },
+  colors: ["#93C5FD", "#4B5563"], // bottom segment + top cap
+  legend: {
+    show: false,
+  },
 };
+
+
 const barSeries = [
   { name: "Actual", data: [18, 25, 22, 30, 17, 24] },
   { name: "Projection", data: [20, 27, 24, 32, 19, 26] },
@@ -367,44 +402,7 @@ const Dashboard = () => {
             </div>
           </div>
         </div>
-        {/* <div className="bg-white rounded-2xl border border-gray-100 p-4">
-          <p className="text-sm font-medium text-gray-800 mb-4">Total Sales</p>
-          <Chart
-            options={donutOptions}
-            series={donutSeries}
-            type="donut"
-            height={240}
-          />
-          <div className="mt-4 space-y-2 text-sm">
-            <div className="flex items-center justify-between">
-              <span className="flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-black"></span> Direct
-              </span>
-              <span>$300.56</span>
-            </div>
-            <div className="flex items-center justify-between">
-              <span className="flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-green-500"></span>{" "}
-                Affiliate
-              </span>
-              <span>$135.18</span>
-            </div>
-            <div className="flex items-center justify-between">
-              <span className="flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-blue-400"></span>{" "}
-                Sponsored
-              </span>
-              <span>$154.02</span>
-            </div>
-            <div className="flex items-center justify-between">
-              <span className="flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-purple-400"></span>{" "}
-                E-mail
-              </span>
-              <span>$48.96</span>
-            </div>
-          </div>
-        </div> */}
+       
       </div>
 
       <div
