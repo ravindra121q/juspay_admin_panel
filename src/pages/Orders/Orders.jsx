@@ -361,7 +361,9 @@ const Orders = () => {
                       <tr
                         key={row.id}
                         className={clsx(
-                          selected ? "bg-gray-100" : "hover:bg-[#272727]",
+                          selected
+                            ? "bg-gray-100 text-black"
+                            : "hover:bg-[#272727]",
                           dark
                             ? "text-gray-400 hover:bg-[#272727]"
                             : "text-gray-500 hover:bg-[#f8f9fb]"
@@ -380,7 +382,11 @@ const Orders = () => {
                         <td className="py-4 px-4 align-top font-medium">
                           <span
                             className={`${
-                              dark ? "text-gray-200" : "text-gray-900"
+                              selected
+                                ? "text-black"
+                                : dark
+                                ? "text-gray-200"
+                                : "text-gray-900"
                             }`}
                           >
                             {row.order}
@@ -397,14 +403,22 @@ const Orders = () => {
                             <div>
                               <div
                                 className={`${
-                                  dark ? "text-gray-100" : "text-gray-900"
+                                  selected
+                                    ? "text-black"
+                                    : dark
+                                    ? "text-gray-200"
+                                    : "text-gray-900"
                                 } font-medium`}
                               >
                                 {row.name}
                               </div>
                               <div
                                 className={`${
-                                  dark ? "text-gray-400" : "text-gray-500"
+                                  selected
+                                    ? "text-black"
+                                    : dark
+                                    ? "text-gray-400"
+                                    : "text-gray-500"
                                 } text-sm`}
                               >
                                 Example role
@@ -416,7 +430,11 @@ const Orders = () => {
                         <td className="py-4 px-4 align-top">
                           <span
                             className={`${
-                              dark ? "text-gray-200" : "text-gray-900"
+                              selected
+                                ? "text-black"
+                                : dark
+                                ? "text-gray-200"
+                                : "text-gray-900"
                             }`}
                           >
                             {row.project}
@@ -426,7 +444,11 @@ const Orders = () => {
                         <td className="py-4 px-4 align-top">
                           <span
                             className={`${
-                              dark ? "text-gray-400" : "text-gray-600"
+                              selected
+                                ? "text-black"
+                                : dark
+                                ? "text-gray-200"
+                                : "text-gray-600"
                             }`}
                           >
                             {row.address}
@@ -437,7 +459,11 @@ const Orders = () => {
                           <Icon icon="mdi:calendar" className="text-gray-400" />
                           <span
                             className={`${
-                              dark ? "text-gray-200" : "text-gray-900"
+                              selected
+                                ? "text-black"
+                                : dark
+                                ? "text-gray-200"
+                                : "text-gray-900"
                             }`}
                           >
                             {row.date}
@@ -454,8 +480,11 @@ const Orders = () => {
                             />
                             <span
                               className={`${
-                                STATUS_STYLES[row.status]?.text ||
-                                "text-gray-400"
+                                selected
+                                  ? "text-black"
+                                  : dark
+                                  ? "text-gray-200"
+                                  : "text-gray-400"
                               } text-sm`}
                             >
                               {row.status}

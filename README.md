@@ -108,7 +108,7 @@ src/
 git clone https://github.com/ravindra121q/juspay_admin_panel
 
 # Navigate to project folder
-cd saas-dashboard
+cd juspay_admin_panel
 
 # Install dependencies
 npm install
@@ -148,6 +148,46 @@ Deployed using **Vercel**
 - Added accessibility features (ARIA roles, semantic HTML).
 - Optimized build for faster loading.
 - Implemented persistent theme toggle using \`localStorage\`.
+
+---
+
+
+---
+
+# 🚧 Implementation
+1. **Scaffold**
+   - `npm create vite@latest` → React + JSX
+   - Install Tailwind, autoprefixer, postcss
+   - Install `react-router-dom`, `apexcharts`, `react-apexcharts`, optionally `clsx`
+2. **Tailwind**
+   - Configure `tailwind.config.js` with JIT and custom colors matching design
+   - Add base font and global styles
+3. **Routing & Auth**
+   - Create `/login`, `/dashboard`, `/orders`
+   - Simple client-side auth: check against `admin@gmail.com` / `admin@1234`
+   - Protect routes with a small `PrivateRoute` wrapper
+4. **Layout**
+   - Responsive sidebar & top header (collapsible on small screens)
+5. **Dashboard**
+   - KPI cards (use CSS transforms/hover)
+   - Charts: use ApexCharts wrapper components (bar / line). Use the bar configuration we iterated on (flat bottom + rounded top cap).
+   - Use skeleton loaders for async feel
+6. **Order List**
+   - Table with columns: Order ID, Customer, Date, Amount, Status
+   - Search: debounced client-side search filtering on relevant fields
+   - Sorting: multi-column toggles (asc → desc → default) or single column with indicator
+   - Pagination: simple client-side pagination
+7. **Microinteractions**
+   - Card hover (translateY(-4px) + shadow)
+   - Button ripple/hover
+   - Sort icon transitions and sort direction animation
+8. **Accessibility**
+   - Button `aria-pressed`, inputs labeled, `role="status"` for loaders
+   - Keyboard focus states visible
+9. **Polish**
+   - Cross-browser test
+10. **Deploy**
+    - Push `main` to GitHub and connect to Vercel
 
 ---
 

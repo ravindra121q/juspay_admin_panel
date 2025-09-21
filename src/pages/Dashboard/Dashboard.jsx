@@ -52,7 +52,6 @@ const barOptions = {
   },
 };
 
-
 const barSeries = [
   { name: "Actual", data: [18, 25, 22, 30, 17, 24] },
   { name: "Projection", data: [20, 27, 24, 32, 19, 26] },
@@ -153,7 +152,7 @@ const Dashboard = () => {
             <div className="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-6">
               <div
                 className={clsx(
-                  "rounded-2xl p-6 h-fit",
+                  "rounded-2xl p-6 h-fit transition-transform transform hover:scale-[1.02] hover:shadow-lg",
                   dark ? "bg-[#e2f5ff]" : "bg-[rgba(226,244,255,0.9)]"
                 )}
                 aria-label="Customers card"
@@ -188,7 +187,7 @@ const Dashboard = () => {
 
               <div
                 className={clsx(
-                  "rounded-2xl p-6 h-fit",
+                  "rounded-2xl p-6 h-fit transition-transform transform hover:scale-[1.02] hover:shadow-lg",
                   dark
                     ? "bg-[#282828] border-0"
                     : "bg-[#F7F9FB] border-gray-100"
@@ -225,7 +224,7 @@ const Dashboard = () => {
 
               <div
                 className={clsx(
-                  "rounded-2xl p-6 h-fit",
+                  "rounded-2xl p-6 h-fit transition-transform transform hover:scale-[1.02] hover:shadow-lg",
                   dark
                     ? "bg-[#282828] border-0"
                     : "bg-[#F7F9FB] border-gray-100"
@@ -262,7 +261,7 @@ const Dashboard = () => {
 
               <div
                 className={clsx(
-                  "rounded-2xl p-6 h-fit",
+                  "rounded-2xl p-6 h-fit transition-transform transform hover:scale-[1.02] hover:shadow-lg",
                   dark ? "bg-[#e2f5ff]" : "bg-[rgba(226,244,255,0.9)]"
                 )}
                 aria-label="Growth card"
@@ -270,7 +269,7 @@ const Dashboard = () => {
                 <p
                   className={clsx(
                     "text-sm font-semibold",
-                    dark ? "text-gray-200" : "text-gray-700"
+                    dark ? "text-black" : "text-gray-700"
                   )}
                 >
                   Growth
@@ -298,7 +297,7 @@ const Dashboard = () => {
           </div>
           <div
             className={clsx(
-              "rounded-2xl p-6 border lg:col-span-1",
+              "rounded-2xl p-6 border lg:col-span-1 transition hover:shadow-lg",
               dark ? "bg-[#282828] border-gray-800" : "bg-white border-gray-200"
             )}
             aria-label="Projections vs Actuals chart"
@@ -326,7 +325,7 @@ const Dashboard = () => {
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         <div
           className={clsx(
-            "rounded-2xl border border-gray-100 p-4 lg:col-span-2",
+            "rounded-2xl border border-gray-100 p-4 lg:col-span-2 transition hover:shadow-lg",
             dark ? "bg-[#282828] border-gray-800" : "bg-white border-gray-200"
           )}
         >
@@ -402,7 +401,6 @@ const Dashboard = () => {
             </div>
           </div>
         </div>
-       
       </div>
 
       <div
